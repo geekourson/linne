@@ -1,0 +1,16 @@
+{
+ "n_refs": 1330777,
+ "n_requetes": {
+  "val_vues": 20000,
+  "val_inedites": 20000
+ },
+ "kmer8_val_vues_exactitude_genre": 0.96685,
+ "kmer8_val_vues_sim_mediane": 0.9859350919723511,
+ "kmer8_val_inedites_exactitude_genre": 0.83445,
+ "kmer8_val_inedites_sim_mediane": 0.8234337568283081,
+ "ckpt": "checkpoints/linne50m_r1_best.pt",
+ "step": 33000,
+ "modeleA_val_vues_exactitude_genre": 0.8969,
+ "modeleA_val_inedites_exactitude_genre": 0.5978,
+ "duree_s": 6310.7
+}

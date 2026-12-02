@@ -1,0 +1,12 @@
+{
+ "ckpt": "checkpoints/linne75m_iso_best.pt",
+ "step": 23000,
+ "tokens_vus": 1130496000,
+ "parametres_non_embedding": 79319680,
+ "val_vues_bits_par_base": 0.23671940684163784,
+ "val_vues_tokens": 23463852,
+ "val_inedites_bits_par_base": 0.35089564027005815,
+ "val_inedites_tokens": 43654844,
+ "ecart_bits": 0.11417623342842032,
+ "duree_s": 402.4
+}

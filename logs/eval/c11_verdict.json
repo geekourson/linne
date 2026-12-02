@@ -1,0 +1,27 @@
+{
+ "stats": {
+  "negatifs": 68418,
+  "non_eligible": 10105,
+  "positifs": 255,
+  "exclu_deplacement_en_bloc": 225
+ },
+ "n_evalue": 68673,
+ "taux_de_base": 0.0037132497488095756,
+ "modeleB": {
+  "positifs_top": 3,
+  "lift_top": 1.6158352941176473,
+  "precision_moyenne": 0.005475150777982216
+ },
+ "kmer8": {
+  "positifs_top": 2,
+  "lift_top": 1.0772235294117647,
+  "precision_moyenne": 0.005334108115681825
+ },
+ "exploratoire_A": {
+  "positifs_top": 1,
+  "lift_top": 0.5386117647058823,
+  "precision_moyenne": 0.004825054942536251
+ },
+ "c11a_lift_modele_ge_3": false,
+ "c11b_gain_relatif": 0.5000000000000002
+}

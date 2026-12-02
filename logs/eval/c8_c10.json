@@ -1,0 +1,23 @@
+{
+ "ckpt_b": "checkpoints/b_principal.pt",
+ "c8_val_vues": {
+  "n": 20000,
+  "part_genre_connu_de_B": 0.992,
+  "modeleB": 0.5202,
+  "kmer8": 0.96685
+ },
+ "c8_val_inedites": {
+  "n": 20000,
+  "part_genre_connu_de_B": 0.9975,
+  "modeleB": 0.5159,
+  "kmer8": 0.8329
+ },
+ "c10": {
+  "n": 20000,
+  "n_echanges": 400,
+  "auroc_modeleB": 0.9496889030612244,
+  "auroc_kmer8_top1": 0.9820408163265306,
+  "auroc_kmer8_top10_complementaire": 0.9886253826530612
+ },
+ "duree_s": 890.7
+}

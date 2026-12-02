@@ -1,0 +1,842 @@
+[
+ {
+  "old": "Agapetus padanus",
+  "new": "Synagapetus padanus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 5,
+  "total": 7
+ },
+ {
+  "old": "Leptura maculata",
+  "new": "Rutpela maculata",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 31,
+  "total": 41
+ },
+ {
+  "old": "Chloreuptychia herseis",
+  "new": "Pseudeuptychia herseis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 22
+ },
+ {
+  "old": "Enodia portlandia",
+  "new": "Lethe portlandia",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Aphodius sphacelatus",
+  "new": "Melinopterus sphacelatus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 15,
+  "total": 16
+ },
+ {
+  "old": "Andricus parmula",
+  "new": "Feron parmula",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Coptobasis lunalis",
+  "new": "Pramadea lunalis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 3,
+  "total": 5
+ },
+ {
+  "old": "Mellicta deione",
+  "new": "Melitaea deione",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 26,
+  "total": 39
+ },
+ {
+  "old": "Baris lepidii",
+  "new": "Aulacobaris lepidii",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 3,
+  "total": 7
+ },
+ {
+  "old": "Parasarpa albomaculata",
+  "new": "Limenitis albomaculata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 6,
+  "total": 6
+ },
+ {
+  "old": "Alagoasa petaurista",
+  "new": "Kuschelina petaurista",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Aphodius rubricosus",
+  "new": "Pharaphodius rubricosus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Brevantennia adriatica",
+  "new": "Dahlica adriatica",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 8
+ },
+ {
+  "old": "Pachycondyla lineaticeps",
+  "new": "Neoponera lineaticeps",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 25,
+  "total": 32
+ },
+ {
+  "old": "Lycaena dione",
+  "new": "Tharsalea dione",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 7,
+  "total": 7
+ },
+ {
+  "old": "Camponotus nipponicus",
+  "new": "Colobopsis nipponica",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Norellia mirusae",
+  "new": "Norellisoma mirusae",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Erigorgus stenotus",
+  "new": "Erigorgus stenotus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Eurema hecabe",
+  "new": "Terias hecabe",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 262,
+  "total": 375
+ },
+ {
+  "old": "Monomorium gilberti",
+  "new": "Chelaner gilberti",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Empoasca onukii",
+  "new": "Matsumurasca onukii",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 3,
+  "total": 822
+ },
+ {
+  "old": "Oresigenus jaspei",
+  "new": "Quaestus jaspei",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Zorotypus huxleyi",
+  "new": "Brazilozoros huxleyi",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Phiaris heinrichana",
+  "new": "Olethreutes heinrichana",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 28,
+  "total": 28
+ },
+ {
+  "old": "Clossiana thore",
+  "new": "Boloria thore",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 18,
+  "total": 48
+ },
+ {
+  "old": "Aphrissa statira",
+  "new": "Phoebis statira",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 83,
+  "total": 102
+ },
+ {
+  "old": "Aphodius affinis",
+  "new": "Nimbus affinis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Nematus lipovskyi",
+  "new": "Euura lipovskyi",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 15
+ },
+ {
+  "old": "Neotibicen auletes",
+  "new": "Megatibicen auletes",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 4,
+  "total": 4
+ },
+ {
+  "old": "Lithurgus echinocacti",
+  "new": "Lithurgopsis echinocacti",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Altinote hilaris",
+  "new": "Actinote hilaris",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 12
+ },
+ {
+  "old": "Speyeria mormonia",
+  "new": "Argynnis mormonia",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 10,
+  "total": 10
+ },
+ {
+  "old": "Morys geisa",
+  "new": "Lerema geisa",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 4,
+  "total": 4
+ },
+ {
+  "old": "Ceratopsyche ardens",
+  "new": "Hydropsyche ardens",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Meimuna kuroiwae",
+  "new": "Streeyola kuroiwae",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 331
+ },
+ {
+  "old": "Epilachna orthofasciata",
+  "new": "Afissa orthofasciata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Platychila pallida",
+  "new": "Platychile pallida",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 3
+ },
+ {
+  "old": "Epilachna flavicollis",
+  "new": "Afissa flavicollis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Mellicta ambigua",
+  "new": "Melitaea ambigua",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 164,
+  "total": 166
+ },
+ {
+  "old": "Elophos caelibaria",
+  "new": "Sciadia caelibaria",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 16,
+  "total": 27
+ },
+ {
+  "old": "Stenocallida augusticollis",
+  "new": "Calleida angusticollis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Spindasis lohita",
+  "new": "Cigaritis lohita",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 3,
+  "total": 11
+ },
+ {
+  "old": "Ocypus globulifer",
+  "new": "Tasgius globulifer",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 3,
+  "total": 3
+ },
+ {
+  "old": "Gnophos sartata",
+  "new": "Dicrognophos sartata",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 16,
+  "total": 18
+ },
+ {
+  "old": "Calospila argenissa",
+  "new": "Hypophylla argenissa",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Candalides erinus",
+  "new": "Erina erinus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 4,
+  "total": 10
+ },
+ {
+  "old": "Triatoma barberi",
+  "new": "Hospesneotomae barberi",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 1
+ },
+ {
+  "old": "Acraea igola",
+  "new": "Telchinia igola",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Eilema rungsi",
+  "new": "Katha rungsi",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 7
+ },
+ {
+  "old": "Calodia obliquasimilaris",
+  "new": "Webbolidia obliquasimilaris",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Acraea encedana",
+  "new": "Telchinia encedana",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 2,
+  "total": 3
+ },
+ {
+  "old": "Neocoenorhinidius assimilis",
+  "new": "Neocoenorrhinus assimilis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Mellicta caucasogenita",
+  "new": "Melitaea caucasogenita",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 7
+ },
+ {
+  "old": "Cechenena pollux",
+  "new": "Cechetra pollux",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Trioza emarginata",
+  "new": "Powellia emarginata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Pachycondyla marginata",
+  "new": "Neoponera marginata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 0,
+  "total": 2
+ },
+ {
+  "old": "Papilio castor",
+  "new": "Charaxes castor",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Brueelia semiannulata",
+  "new": "Olivinirmus semiannulatus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 24,
+  "total": 24
+ },
+ {
+  "old": "Bordaia pica",
+  "new": "Abantiades pica",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 4,
+  "total": 5
+ },
+ {
+  "old": "Papuadytes hintelmannae",
+  "new": "Exocelina hintelmannae",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Scopula sentinaria",
+  "new": "Holarctias sentinaria",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 16,
+  "total": 16
+ },
+ {
+  "old": "Leucopis argenticollis",
+  "new": "Leucotaraxis argenticollis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 358,
+  "total": 614
+ },
+ {
+  "old": "Mecynorrhina torquata",
+  "new": "Mecynorhina torquata",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Neurhermes tonkinensis",
+  "new": "Protohermes tonkinensis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 9
+ },
+ {
+  "old": "Hepialus renzhiensis",
+  "new": "Thitarodes renzhiensis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Apatelodes satellitia",
+  "new": "Pantelodes satellitia",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 7,
+  "total": 7
+ },
+ {
+  "old": "Lachnoderma hirsutum",
+  "new": "Dasiosoma hirsutum",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Shelfordella lateralis",
+  "new": "Periplaneta lateralis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 20,
+  "total": 54
+ },
+ {
+  "old": "Cerapachys sauteri",
+  "new": "Chrysapace sauteri",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 2
+ },
+ {
+  "old": "Protogoniomorpha cytora",
+  "new": "Junonia cytora",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Chopralla ceylonensis",
+  "new": "Centroptella ceylonensis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Philotiella speciosa",
+  "new": "Euphilotes speciosa",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 3,
+  "total": 3
+ },
+ {
+  "old": "Chalia grisea",
+  "new": "Lomera grisea",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Acalles aeonii",
+  "new": "Aeoniacalles aeonii",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 5,
+  "total": 5
+ },
+ {
+  "old": "Mylon pelopidas",
+  "new": "Hoodus pelopidas",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 28,
+  "total": 29
+ },
+ {
+  "old": "Homalictus megastigmus",
+  "new": "Lasioglossum megastigmum",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Oreonebria bremii",
+  "new": "Nebria bremii",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 7,
+  "total": 9
+ },
+ {
+  "old": "Paliga rubicundalis",
+  "new": "Ecpyrrhorrhoe rufipicta",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 4
+ },
+ {
+  "old": "Cryphia muralis",
+  "new": "Bryopsis muralis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 4,
+  "total": 10
+ },
+ {
+  "old": "Autochton longipennis",
+  "new": "Cecropterus longipennis",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 3,
+  "total": 10
+ },
+ {
+  "old": "Oreonebria angustata",
+  "new": "Nebria angustata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Taophila mars",
+  "new": "Tricholapita mars",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 12,
+  "total": 14
+ },
+ {
+  "old": "Aricia saepiolus",
+  "new": "Icaricia saepiolus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 100,
+  "total": 100
+ },
+ {
+  "old": "Doratulina grandis",
+  "new": "Stirellus grandis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Zeugodacus expandens",
+  "new": "Bactrocera expandens",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Monomorium insolescens",
+  "new": "Chelaner insolescens",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Glacies bentelii",
+  "new": "Psodos bentelii",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 9,
+  "total": 10
+ },
+ {
+  "old": "Papuadytes punctipennis",
+  "new": "Exocelina punctipennis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 5,
+  "total": 5
+ },
+ {
+  "old": "Mecynorrhina polyphemus",
+  "new": "Mecynorhina polyphemus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Aglymbus gestroi",
+  "new": "Copelatus gestroi",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Enedreytes sepicola",
+  "new": "Pseudeuparius sepicola",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 5,
+  "total": 5
+ },
+ {
+  "old": "Lycaena epixanthe",
+  "new": "Tharsalea epixanthe",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 4,
+  "total": 6
+ },
+ {
+  "old": "Colotis agoye",
+  "new": "Teracolus agoye",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 8,
+  "total": 8
+ },
+ {
+  "old": "Xyleborus dolosus",
+  "new": "Debus dolosus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 1
+ },
+ {
+  "old": "Splendeuptychia furina",
+  "new": "Nhambikuara furina",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Altinote momina",
+  "new": "Actinote momina",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Prionocyphon insolitus",
+  "new": "Macrodascillus insolitus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 6,
+  "total": 6
+ },
+ {
+  "old": "Andricus gigas",
+  "new": "Feron gigas",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 0
+ },
+ {
+  "old": "Xyleborus metacuneolus",
+  "new": "Tricosa metacuneola",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 1
+ },
+ {
+  "old": "Typhedanus undulatus",
+  "new": "Cogia undulatus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 19,
+  "total": 19
+ },
+ {
+  "old": "Acraea parrhasia",
+  "new": "Telchinia parrhasia",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 4,
+  "total": 4
+ },
+ {
+  "old": "Halterapis minuta",
+  "new": "Compsomelissa minuta",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Chelidurella acanthopygia",
+  "new": "Chelidurella acanthopygia",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 0,
+  "total": 1
+ },
+ {
+  "old": "Trioza colorata",
+  "new": "Powellia colorata",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 4,
+  "total": 4
+ },
+ {
+  "old": "Micropterna fissa",
+  "new": "Stenophylax fissus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Phyllium tibetense",
+  "new": "Cryptophyllium tibetense",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 4
+ },
+ {
+  "old": "Schuhistes lekkersingia",
+  "new": "Parasciodema lekkersingia",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Habrodais grunus",
+  "new": "Hypaurotis grunus",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 2
+ },
+ {
+  "old": "Xyleborus defensus",
+  "new": "Debus defensus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Speyeria diana",
+  "new": "Argynnis diana",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Geotrechus victoriai",
+  "new": "Aphaenops victoriai",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Monomorium sculpturatum",
+  "new": "Chelaner sculpturatus",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Cochylis dubitana",
+  "new": "Neocochylis dubitana",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 25,
+  "total": 27
+ },
+ {
+  "old": "Monomorium albipes",
+  "new": "Chelaner albipes",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 1,
+  "total": 1
+ },
+ {
+  "old": "Diatenes chalybescens",
+  "new": "Lophotavia chalybescens",
+  "kind": "vers_genre_nouveau",
+  "avant2019": 2,
+  "total": 2
+ },
+ {
+  "old": "Oreonebria picea",
+  "new": "Nebria picea",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 1,
+  "total": 3
+ },
+ {
+  "old": "Lithomoia solidaginis",
+  "new": "Xylena solidaginis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 8,
+  "total": 8
+ },
+ {
+  "old": "Antanartia hippomene",
+  "new": "Vanessa hippomene",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 5,
+  "total": 6
+ },
+ {
+  "old": "Erynnis tristis",
+  "new": "Gesta tristis",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 27,
+  "total": 27
+ },
+ {
+  "old": "Erynnis lucilius",
+  "new": "Gesta lucilius",
+  "kind": "vers_genre_existant_2018",
+  "avant2019": 6,
+  "total": 6
+ }
+]

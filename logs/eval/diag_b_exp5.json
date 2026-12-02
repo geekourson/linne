@@ -1,0 +1,78 @@
+{
+ "ckpt_b": "checkpoints/exp/b_exp5.pt",
+ "recette": {
+  "ckpt_a": "checkpoints/linne50m_r1_best.pt",
+  "nom": "b_exp5",
+  "meta": "data/prep/sequences.tsv.gz",
+  "exclure_pli": null,
+  "pas": 48500,
+  "lot": 48,
+  "lr": 0.0003,
+  "chauffe": 200,
+  "sortie": "checkpoints/exp",
+  "log_dir": "logs/runs",
+  "geler": 12,
+  "mult_lr_taxons": 10.0,
+  "compiler": true,
+  "plafond": 5,
+  "max_secondes": 900.0,
+  "eval_chaque": 500,
+  "masquer": true,
+  "equilibrer_genres": false
+ },
+ "train": {
+  "n": 2867,
+  "exactitude": 0.3442622950819672,
+  "genres_vus_1_2": {
+   "n": 55,
+   "exactitude": 0.0
+  },
+  "genres_vus_2_5": {
+   "n": 132,
+   "exactitude": 0.015151515151515152
+  },
+  "genres_vus_5_20": {
+   "n": 653,
+   "exactitude": 0.026033690658499236
+  },
+  "genres_vus_20_100": {
+   "n": 931,
+   "exactitude": 0.1535982814178303
+  },
+  "genres_vus_100_1000000000": {
+   "n": 1096,
+   "exactitude": 0.7527372262773723
+  }
+ },
+ "val_vues": {
+  "n": 2976,
+  "exactitude": 0.39348118279569894,
+  "genres_vus_1_2": {
+   "n": 24,
+   "exactitude": 0.0
+  },
+  "genres_vus_2_5": {
+   "n": 60,
+   "exactitude": 0.0
+  },
+  "genres_vus_5_20": {
+   "n": 630,
+   "exactitude": 0.015873015873015872
+  },
+  "genres_vus_20_100": {
+   "n": 981,
+   "exactitude": 0.17533129459734964
+  },
+  "genres_vus_100_1000000000": {
+   "n": 1281,
+   "exactitude": 0.7720530835284933
+  }
+ },
+ "norme_tete_genre": {
+  "1_2": 4.160607814788818,
+  "2_5": 4.641909599304199,
+  "5_20": 4.674027919769287,
+  "20_100": 4.658812046051025,
+  "100_1000000000": 3.9577066898345947
+ }
+}

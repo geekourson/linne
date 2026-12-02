@@ -1,0 +1,27 @@
+{
+ "ckpt": "checkpoints/linne50m_r1_best.pt",
+ "step": 33000,
+ "n": 2000,
+ "perte_mediane_reels_bits": 0.294712748937791,
+ "aleatoire": {
+  "auroc_modeleA": 1.0,
+  "auroc_kmer8": 0.99932075,
+  "perte_mediane_bits": 2.0391481583375954
+ },
+ "melange_codons": {
+  "auroc_modeleA": 0.99999975,
+  "auroc_kmer8": 0.997121375,
+  "perte_mediane_bits": 1.949135706546368
+ },
+ "indels_5pc": {
+  "auroc_modeleA": 0.997051,
+  "auroc_kmer8": 0.766838,
+  "perte_mediane_bits": 1.3854642021786958
+ },
+ "exploratoire_un_indel": {
+  "auroc_modeleA": 0.67357025,
+  "auroc_kmer8": 0.531751125,
+  "perte_mediane_bits": 0.40158331637863987
+ },
+ "duree_s": 240.4
+}

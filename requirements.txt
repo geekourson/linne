@@ -1,0 +1,10 @@
+# Versions effectivement utilisées pour produire les résultats publiés (Python 3.10).
+# PyTorch s'installe à part, avec l'index correspondant à votre CUDA :
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+
+torch==2.10.0
+numpy==2.0.2
+scipy==1.15.3
+
+# Figures (optionnel : uniquement pour scripts/figures_article.py)
+matplotlib==3.10.3

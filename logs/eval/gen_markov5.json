@@ -1,0 +1,31 @@
+{
+ "source": {
+  "fichier": "logs/eval/generees/markov5_brut.txt"
+ },
+ "reel": {
+  "n_generees": 2000,
+  "n_longues": 2000,
+  "part_longues": 1.0,
+  "longueur_mediane": 627.5,
+  "c4_taux_cadre_ouvert": 0.9795,
+  "c4_taux_cadre_ouvert_code_invertebre_seul": 0.9805,
+  "part_identifiees_vertebre": 0.0955,
+  "c6_kl_composition": 8.872129130589081e-07,
+  "c6_periodicite3": 0.10280818123455558
+ },
+ "genere": {
+  "n_generees": 2000,
+  "n_longues": 898,
+  "part_longues": 0.449,
+  "longueur_mediane": 429.5,
+  "c4_taux_cadre_ouvert": 0.0011135857461024498,
+  "c4_taux_cadre_ouvert_code_invertebre_seul": 0.0011135857461024498,
+  "part_identifiees_vertebre": 0.0,
+  "c6_kl_composition": 4.9910676264589265e-05,
+  "c6_periodicite3": 0.006892410803336596,
+  "c6_periodicite3_relative": 0.06704146227051373
+ },
+ "temperature": 1.0,
+ "graine": 1234,
+ "duree_s": 11.0
+}

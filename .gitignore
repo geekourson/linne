@@ -1,0 +1,28 @@
+# Données, poids et sorties lourdes : volumineux et régénérables, jamais versionnés.
+# (Dans le dépôt de travail, data/, checkpoints/ et runs/ sont des liens vers un disque NVMe.)
+data/*
+!data/prep/
+data/prep/*
+!data/prep/vocab.json
+!data/prep/plis_c11.json
+/checkpoints/
+/runs/
+demo/ressources
+
+# Les scores C11 se décompressent depuis docs/c11/ pour vérifier leur sha256.
+logs/eval/c11_scores.tsv
+
+*.pt
+*.bin
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Système
+.DS_Store
+.idea/
+.vscode/

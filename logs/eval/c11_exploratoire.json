@@ -1,0 +1,57 @@
+{
+ "modeleB": {
+  "auroc": 0.623546435148645,
+  "positifs_top100": 2,
+  "lift_top100": 5.386117647058824,
+  "positifs_top500": 3,
+  "lift_top500": 1.6158352941176473,
+  "positifs_top1000": 8,
+  "lift_top1000": 2.1544470588235294,
+  "positifs_top2000": 16,
+  "lift_top2000": 2.1544470588235294,
+  "positifs_top5000": 31,
+  "lift_top5000": 1.6696964705882353,
+  "positifs_top10000": 46,
+  "lift_top10000": 1.2388070588235294
+ },
+ "kmer8": {
+  "auroc": 0.6026846793556793,
+  "positifs_top100": 1,
+  "lift_top100": 2.693058823529412,
+  "positifs_top500": 2,
+  "lift_top500": 1.0772235294117647,
+  "positifs_top1000": 6,
+  "lift_top1000": 1.6158352941176473,
+  "positifs_top2000": 14,
+  "lift_top2000": 1.8851411764705883,
+  "positifs_top5000": 30,
+  "lift_top5000": 1.6158352941176473,
+  "positifs_top10000": 56,
+  "lift_top10000": 1.5081129411764707
+ },
+ "exploratoire_A": {
+  "auroc": 0.5969271359044948,
+  "positifs_top100": 0,
+  "lift_top100": 0.0,
+  "positifs_top500": 1,
+  "lift_top500": 0.5386117647058823,
+  "positifs_top1000": 2,
+  "lift_top1000": 0.5386117647058823,
+  "positifs_top2000": 10,
+  "lift_top2000": 1.346529411764706,
+  "positifs_top5000": 20,
+  "lift_top5000": 1.0772235294117647,
+  "positifs_top10000": 47,
+  "lift_top10000": 1.2657376470588237
+ },
+ "bootstrap_diff_positifs_top500_B_moins_kmer": {
+  "moyenne": 1.085,
+  "ic95": [
+   -3.0,
+   6.0
+  ],
+  "part_sup_0": 0.6055
+ },
+ "n": 68673,
+ "positifs": 255
+}

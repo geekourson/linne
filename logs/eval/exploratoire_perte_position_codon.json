@@ -1,0 +1,18 @@
+{
+ "n_sequences": 1000,
+ "perte_moyenne_bits": {
+  "position_1": 0.1476,
+  "position_2": 0.0298,
+  "position_3": 0.6104
+ },
+ "part_de_la_perte_totale": {
+  "position_1": 0.1871,
+  "position_2": 0.0378,
+  "position_3": 0.7751
+ },
+ "part_positions_sup_1_bit": {
+  "position_1": 0.0418,
+  "position_2": 0.0065,
+  "position_3": 0.1955
+ }
+}

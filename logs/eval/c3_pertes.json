@@ -1,0 +1,12 @@
+{
+ "ckpt": "checkpoints/linne50m_r1_best.pt",
+ "step": 33000,
+ "tokens_vus": 1622016000,
+ "parametres_non_embedding": 51397120,
+ "val_vues_bits_par_base": 0.23327685616547097,
+ "val_vues_tokens": 23463852,
+ "val_inedites_bits_par_base": 0.3488262784271797,
+ "val_inedites_tokens": 43654844,
+ "ecart_bits": 0.11554942226170875,
+ "duree_s": 298.2
+}

@@ -1,0 +1,50 @@
+{
+ "source": {
+  "ckpt": "checkpoints/linne50m_r1_step020000.pt",
+  "step": 20000,
+  "tokens_vus": 983040000
+ },
+ "reel": {
+  "n_generees": 500,
+  "n_longues": 500,
+  "part_longues": 1.0,
+  "longueur_mediane": 629.5,
+  "c4_taux_cadre_ouvert": 0.982,
+  "c4_taux_cadre_ouvert_code_invertebre_seul": 0.984,
+  "part_identifiees_vertebre": 0.114,
+  "c6_kl_composition": 6.433172468339136e-05,
+  "c6_periodicite3": 0.10294839485401278
+ },
+ "genere": {
+  "n_generees": 500,
+  "n_longues": 439,
+  "part_longues": 0.878,
+  "longueur_mediane": 600.5,
+  "c4_taux_cadre_ouvert": 0.9339407744874715,
+  "c4_taux_cadre_ouvert_code_invertebre_seul": 0.9407744874715261,
+  "part_identifiees_vertebre": 0.07289293849658314,
+  "c6_kl_composition": 0.0004163389700061089,
+  "c6_periodicite3": 0.10589023293055162,
+  "c6_periodicite3_relative": 1.0285758518208132
+ },
+ "temperature": 1.0,
+ "graine": 1234,
+ "c5": {
+  "groupes": {
+   "insecte": {
+    "n": 198,
+    "reel": 0.023049555273189328,
+    "genere": 0.022405179445350733
+   },
+   "vertebre": {
+    "n": 192,
+    "reel": 2.618349392542941e-05,
+    "genere": 0.0008675534991324465
+   }
+  },
+  "rapport_reel": 880.3086149936469,
+  "rapport_genere": 25.825703507340943,
+  "reproduction_log": 0.4795338586256216
+ },
+ "duree_s": 46.6
+}
