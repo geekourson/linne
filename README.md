@@ -20,6 +20,24 @@ It reads letters, A, C, G, T, one at a time, and its only task is to guess the n
 
 ---
 
+## The trained models
+
+| Model | Content |
+|---|---|
+| [linne-50m](https://huggingface.co/billygeekourson/linne-50m) | model A, generative, no labels; loads as a standard `LlamaForCausalLM` |
+| [linne-b-50m](https://huggingface.co/billygeekourson/linne-b-50m) | the five model B of the retrospective test (order › family › genus, label audit) |
+
+```python
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+tok = AutoTokenizer.from_pretrained("billygeekourson/linne-50m")
+model = AutoModelForCausalLM.from_pretrained("billygeekourson/linne-50m")
+ids = tok("ACTTTATATTTTATTTTTGGAGCATGAGCAGG", return_tensors="pt").input_ids
+print(tok.decode(model.generate(ids, max_new_tokens=650, do_sample=True, top_k=0, eos_token_id=2,
+                                pad_token_id=0)[0], skip_special_tokens=True))
+```
+
+
 ## The method: write the beliefs first
 
 Before the first sequence was downloaded, I committed [`CROYANCES.md`](CROYANCES.md): **13 numbered, falsifiable predictions**, each with its refutation criterion, on 2026-11-24 at 15:32:55 UTC. The file was never modified afterwards and is reproduced here as is.
@@ -159,6 +177,7 @@ The C11 folds are fixed in [`data/prep/plis_c11.json`](data/prep/plis_c11.json) 
 | `scripts/diag_b.py` | the diagnosis of model B's plateau (accuracy by genus frequency) |
 | `scripts/c11_*.py`, `scripts/perte_par_position_codon.py` | exploratory analyses run after the verdicts |
 | `scripts/figures_article.py` | the figures in `assets/`, from the logs |
+| `scripts/convertir_hf.py`, `scripts/cartes_hf/` | conversion to the Hugging Face format, with numerical checks |
 | `scripts/faisabilite/` | the feasibility study: genus changes between two taxdumps, COI before 2019 |
 | `demo/serveur.py`, `scripts/preparer_demo.py` | the CPU inference service behind the online demo |
 | `tests/test_outils.py` | KV-cache generation must match naive generation |
@@ -209,6 +228,8 @@ Il lit des lettres, A, C, G, T, une par une, et sa seule tâche est de deviner l
 ```
 
 **[Lire l'article complet](https://www.billygirboux.fr/fr/blog/)** *(lien à ajouter à la publication)* : le récit du projet, les 13 prédictions écrites avant la première donnée, et les erreurs.
+
+**Les modèles** : [linne-50m](https://huggingface.co/billygeekourson/linne-50m) (génératif, chargeable comme un Llama standard) et [linne-b-50m](https://huggingface.co/billygeekourson/linne-b-50m) (les cinq modèles B du test rétrospectif).
 
 ## La méthode : écrire ses croyances d'abord
 
