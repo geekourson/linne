@@ -14,7 +14,7 @@ It reads letters, A, C, G, T, one at a time, and its only task is to guess the n
 5 / 13          pre-registered beliefs confirmed, 8 refuted
 ```
 
-**[Read the full article](https://www.billygirboux.fr/fr/blog/)** *(link to be added on publication, in French)*: the story of the project, the 13 predictions written before the first piece of data, and the mistakes.
+**[Read the full article and try the demo](https://www.billygirboux.fr/linne)** (in French): the story of the project, the 13 predictions written before the first piece of data, and the mistakes. The demo audits your own COI sequences.
 
 > Code comments and project logs are in French. This README covers what you need to reproduce the experiment.
 
@@ -227,7 +227,7 @@ Il lit des lettres, A, C, G, T, une par une, et sa seule tâche est de deviner l
 5 / 13          croyances pré-enregistrées confirmées, 8 réfutées
 ```
 
-**[Lire l'article complet](https://www.billygirboux.fr/fr/blog/)** *(lien à ajouter à la publication)* : le récit du projet, les 13 prédictions écrites avant la première donnée, et les erreurs.
+**[Lire l'article complet et essayer la démo](https://www.billygirboux.fr/linne)** : le récit du projet, les 13 prédictions écrites avant la première donnée, et les erreurs. La démo audite vos propres séquences COI.
 
 **Les modèles** : [linne-50m](https://huggingface.co/billygeekourson/linne-50m) (génératif, chargeable comme un Llama standard) et [linne-b-50m](https://huggingface.co/billygeekourson/linne-b-50m) (les cinq modèles B du test rétrospectif).
 
